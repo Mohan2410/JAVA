@@ -46,5 +46,8 @@ public class Example02{
 
         List<Integer> descOrderMrks = marks.stream().sorted((i1,i2)->i2.compareTo(i1)).collect(Collectors.toList());
         System.out.println(descOrderMrks);
+
+        List<Integer> aa = marks.stream().sorted((i1,i2)->i1.compareTo(i2)).collect(Collectors.toList());
+        System.out.println(aa);
     }
 }
